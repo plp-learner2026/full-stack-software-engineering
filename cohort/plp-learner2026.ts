@@ -14,7 +14,7 @@ const me: CohortMember = {
     "Build real-world applications",
     "Become a professional developer"
   ],
-  githubUrl: "https://github.com/YOUR-USERNAME",
+  githubUrl: "https://github.com/plp-learner2026",
 };
 
 function introduce(member: CohortMember): string {
