@@ -19,7 +19,16 @@ const member: CohortMember = {
 };
 
 function introduce(member: CohortMember): string {
-  return `Hi, my name is ${member.name}, I am from ${member.location}, and my goals are to ${member.goals.join(", ")}.`;
+  const goals = member.goals;
+
+  const goalList =
+    goals.length === 1
+      ? goals[0]
+      : goals.length === 2
+        ? goals.join(" and ")
+        : `${goals.slice(0, -1).join(", ")}, and ${goals[goals.length - 1]}`;
+
+  return `Hi, my name is ${member.name}, I am from ${member.location}, and my goals are to ${goalList}.`;
 }
 
 console.log(introduce(member));
